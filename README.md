@@ -163,7 +163,7 @@ From Kaggle competitions to production ML systems, gradient boosting machines do
   - [[Paper](https://arxiv.org/abs/2603.06904)]
   - *Generative tabular models built from XGBoost: a diffusion model that uses trees as the score estimator, and a hierarchical autoregressive model whose conditionals are XGBoost classifiers.*
 
-- **Gradient Regularized Newton Boosting Trees with Global Convergence** (arXiv 2026)
+- **Gradient Regularized Newton Boosting Trees with Global Convergence** (NeurIPS 2026)
   - Zozoulenko, N., Falkowski, D., Cass, T., & Gonon, L.
   - [[Paper](https://arxiv.org/abs/2605.00581)]
   - *Analyzes inexact Newton boosting on Hilbert spaces and introduces Restricted Newton Descent, a globally convergent GBDT step that recovers standard second-order tree boosting as a special case.*
@@ -237,6 +237,16 @@ From Kaggle competitions to production ML systems, gradient boosting machines do
   - Kirschte, M., Peinemann, T., Kostiainen, K., Wichelmann, J., Eisenbarth, T., & Mohammadi, E.
   - [[Paper](https://arxiv.org/abs/2611.14317)] [[Code](https://github.com/kirschte/MammothDP)]
   - *Differentially private boosted trees for trusted execution environments, with timing-side-channel hardening, early stopping that spends no extra privacy budget, and rollback protection that stays safe under those timing attacks.*
+
+- **A General Closed-Form Asymptotic Adaptive Step-Length Scheme for Balanced Gradient Boosting in Distributional Regression** (arXiv 2026)
+  - Wu, Q., Daub, A., Klinkhammer, H., & Mayr, A.
+  - [[Paper](https://arxiv.org/abs/2612.01478)]
+  - *Gives closed-form asymptotic approximations to the optimal step lengths when gradient boosting updates several GAMLSS parameters, avoiding numerical line search for arbitrary distribution parameters.*
+
+- **A Spectral View on Statistical Boosting with Shrunk Optimal Step Lengths** (arXiv 2026)
+  - Daub, A., Säfken, B., & Bergherr, E.
+  - [[Paper](https://arxiv.org/abs/2612.07325)]
+  - *Proves that, for penalized least-squares base-learners in L2 boosting, the optimal step length increases linearly with the penalty under stated conditions, and that shrunk optimal and fixed step lengths can yield approximately the same model.*
 
 ### 2025
 
