@@ -87,7 +87,7 @@ From Kaggle competitions to production ML systems, gradient boosting machines do
 - [PGBM](https://github.com/elephaint/pgbm) - Probabilistic Gradient Boosting Machines with native GPU acceleration, auto-differentiation, and uncertainty estimates. Built on PyTorch/Numba.
 - [GPBoost](https://github.com/fabsig/GPBoost) - Combines gradient boosting with Gaussian process and mixed effects models for spatial/grouped data. Handles random effects and spatial correlations. [[JMLR Paper](https://jmlr.org/papers/v23/20-322.html)] ⭐ 600+
 - [GBNet](https://github.com/mthorrell/gbnet) - Integrates XGBoost/LightGBM with PyTorch for auto-differentiation of custom loss functions and hybrid neural network + GBM models. [[JOSS Paper](https://joss.theoj.org/papers/10.21105/joss.08047)]
-- [Perpetual](https://github.com/perpetual-ml/perpetual) - Hyperparameter-free gradient boosting that self-generalizes. Just set a `budget` parameter instead of tuning hyperparameters. Written in Rust with Python bindings.
+- [Perpetual](https://github.com/deadsoul44/perpetual) - Hyperparameter-free gradient boosting that self-generalizes. Just set a `budget` parameter instead of tuning hyperparameters. Written in Rust with Python bindings.
 - [GBDT-PL](https://github.com/GBDT-PL/GBDT-PL) - Gradient Boosting with Piece-Wise Linear Regression Trees. Accelerates convergence and optimized for SIMD parallelism. (Now available in LightGBM via `linear_tree=true`)
 - [SGTB](https://github.com/bloomberg/sgtb) - Structured Gradient Tree Boosting for collective entity disambiguation by Bloomberg.
 - [AugBoost](https://github.com/ptannor/augboost) - Gradient boosting with step-wise feature augmentation using neural networks. Creates new features during boosting iterations. [[IJCAI 2019 Paper](https://www.ijcai.org/proceedings/2019/0493.pdf)]
@@ -247,6 +247,11 @@ From Kaggle competitions to production ML systems, gradient boosting machines do
   - Daub, A., Säfken, B., & Bergherr, E.
   - [[Paper](https://arxiv.org/abs/2612.07325)]
   - *Proves that, for penalized least-squares base-learners in L2 boosting, the optimal step length increases linearly with the penalty under stated conditions, and that shrunk optimal and fixed step lengths can yield approximately the same model.*
+
+- **Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting** (arXiv 2026)
+  - Waters, E. K., Mengersen, K., Abolghasemi, M., Mathews, K. L., & Helmstedt, K.
+  - [[Paper](https://arxiv.org/abs/2612.40352)]
+  - *KERMIT-Boost adapts XGBoost for spatiotemporal forecasting by kernel-weighted regression of earlier neighboring margins, applied both after fitting and inside the boosting objective.*
 
 ### 2025
 
